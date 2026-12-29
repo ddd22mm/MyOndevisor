@@ -1,0 +1,10 @@
+{
+  "FileVersion": 3, "Version": 2, "VersionName": "2.25",
+  "FriendlyName": "TreeGen Studio", "Category": "Foliage",
+  "Description": "TreeGen Studio import, live bridge and foliage wind.",
+  "CanContainContent": false,
+  "Modules": [
+    { "Name": "TreeGen", "Type": "Runtime", "LoadingPhase": "Default" },
+    { "Name": "TreeGenEditor", "Type": "Editor", "LoadingPhase": "Default" }
+  ]
+}
